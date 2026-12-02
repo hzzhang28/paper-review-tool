@@ -16,6 +16,8 @@
 
 点击 **Paper → 初始化 / 打开项目**，选择受管理的 `.tex` 文件。文件所在目录作为项目根目录，VS Code 同时打开该文件夹，Paper 自动载入或初始化。已有其他工作区时默认使用新窗口，可在 `paperReview.workspace.openMode` 改为当前窗口；保存和取消由 VS Code 处理。
 
+需要固定使用某个 VS Code Profile 时，在插件设置的 `paperReview.workspace.profile` 填写已有 Profile 的名称。这是全局设置，打开项目窗口时生效；留空保持原有行为。目标 Profile 需启用 Paper Review Tool，首次初始化时选择的审计状态也会带入新窗口。
+
 首次打开时选择“全部已审核”或“全部待审核”。再次打开时加载已有人工草稿、审计状态、Issue 和历史。文件夹按钮可切换项目。直接打开受管理文件夹也会自动载入，可用 `paperReview.workspace.autoOpenProject` 关闭；通过插件选择项目始终自动载入。
 
 | 名称 | 含义 |

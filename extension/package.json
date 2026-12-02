@@ -2,7 +2,7 @@
   "name": "paper-review-tool",
   "displayName": "Paper Review Tool",
   "description": "单文件 LaTeX 写作、AI 修改审计与 Issue 管理。",
-  "version": "0.4.10",
+  "version": "0.4.11",
   "publisher": "local-paper-tools",
   "license": "MIT",
   "engines": {
@@ -1414,6 +1414,13 @@
           "order": 81,
           "description": "直接打开已有受管理文件夹时自动载入 Paper 项目。通过插件选择项目始终自动载入。"
         },
+        "paperReview.workspace.profile": {
+          "type": "string",
+          "default": "",
+          "scope": "application",
+          "order": 82,
+          "description": "打开项目文件夹时使用的 VS Code Profile 名称（全局设置）。留空沿用 VS Code 默认行为；填写已有 Profile 的准确名称，并确保该 Profile 已启用 Paper Review Tool。修改后下次打开项目窗口生效。"
+        },
         "paperReview.service.portMode": {
           "type": "string",
           "enum": [
@@ -1490,7 +1497,7 @@
       }
     }
   },
-  "paperReviewBuild": "0.4.10r1",
+  "paperReviewBuild": "0.4.11r1",
   "repository": {
     "type": "git",
     "url": "https://github.com/hzzhang28/paper-review-tool.git"
